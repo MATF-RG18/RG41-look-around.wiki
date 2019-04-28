@@ -9,3 +9,5 @@
 * Maybe: Srediti rotaciju kamere da prati promenu ravni 
 
 
+
+![](https://user-images.githubusercontent.com/44623718/56870456-e1fcb700-6a0f-11e9-8e5d-6a341abb04ff.png)
